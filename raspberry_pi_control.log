@@ -1,0 +1,14 @@
+2026-07-15 16:06:58,532 - raspberry - INFO - System starting...
+2026-07-15 16:06:58,532 - raspberry - INFO - START ON; all other control pins are LOW
+2026-07-15 16:06:58,533 - raspberry - INFO - FORWARD ON; all other control pins are LOW
+2026-07-15 16:06:58,533 - raspberry - INFO - EMERGENCY ON; all other control pins are LOW
+2026-07-15 16:06:58,534 - raspberry - WARNING - Ignored BACKWARD because EMERGENCY is active
+2026-07-15 16:06:58,534 - raspberry - INFO - EMERGENCY OFF; all other control pins are LOW
+2026-07-15 16:24:25,139 - raspberry - INFO - System starting...
+2026-07-15 16:24:25,140 - raspberry - INFO - FORWARD ON; conflicting pins are LOW
+2026-07-15 16:24:25,140 - raspberry - INFO - ARM1_START ON; conflicting pins are LOW
+2026-07-15 16:24:25,141 - raspberry - INFO - ARM2_START ON; conflicting pins are LOW
+2026-07-15 16:24:25,141 - raspberry - INFO - ARM1_STOP ON; conflicting pins are LOW
+2026-07-15 16:24:25,141 - raspberry - INFO - EMERGENCY ON; conflicting pins are LOW
+2026-07-15 16:24:25,142 - raspberry - WARNING - Ignored ARM3_START because EMERGENCY is active
+2026-07-15 16:24:25,142 - raspberry - INFO - EMERGENCY OFF; conflicting pins are LOW
